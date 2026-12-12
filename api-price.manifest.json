@@ -1,8 +1,8 @@
 {
   "schema": "api-price-manifest/v1",
   "catalog_schema": "api-price/v1",
-  "catalog_version": "2026.11.19.2",
+  "catalog_version": "2026.12.12.1",
   "asset": "api-price.toml",
-  "size": 120838,
-  "sha256": "5f2ce33420c672e78751224b12bf2d66706f8a69a100f06d78c9a143f44c8474"
+  "size": 130873,
+  "sha256": "e6e7a0cce3cf519dfee49d02bf388bda055ba710253608e3bf64b5b5cd4431fd"
 }
