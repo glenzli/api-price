@@ -9,11 +9,11 @@ multimodal input, regional processing, priority service, subscriptions, and
 request-level context uplifts remain out of scope unless a catalog row says
 otherwise.
 
-The [2026-12-12 review](reviews/2026-12-12.md) covers 129 model IDs and aliases,
-160 scope/model keys and 270 effective-dated or qualified price periods
-across 11 provider scopes and three client scopes. It includes GPT-6.3 Astra,
-GLM-5.4, Qwen4-35B-A3B, MiniMax M4, and Gemini Nano Banana 3 text rates.
-The [2026-11-19 review](reviews/2026-11-19.md) retains the preceding references.
+The [2026-12-16 review](reviews/2026-12-16.md) covers 130 model IDs and aliases,
+162 scope/model keys and 274 effective-dated or qualified price periods
+across 11 provider scopes and three client scopes. It adds the direct and Alibaba
+Cloud Model Studio International/Singapore rates for DeepSeek-V4.1-Flash-1214.
+The [2026-12-12 review](reviews/2026-12-12.md) retains the preceding references.
 
 ## Files
 

@@ -1,6 +1,6 @@
 schema = "api-price/v1"
-catalog_version = "2026.12.12.1"
-updated_at = "2026-12-12T08:55:48+08:00"
+catalog_version = "2026.12.16.1"
+updated_at = "2026-12-16T00:32:59+08:00"
 currency = "USD"
 unit = "per_million_tokens"
 
@@ -3333,3 +3333,59 @@ cached_input_per_million = 0.27
 rate_tier = "priority"
 note = "Gemini Developer API implicit cache writes cost 1.25x the tier's base input price when a write is billed. Batch is exempt. Cache reads retain the listed discount."
 cache_write_per_million = 6.75
+
+# DeepSeek V4.1 Flash 1214 review
+
+[[references]]
+id = "deepseek-flash-1214-20261216"
+url = "https://api-docs.deepseek.com/quick_start/pricing/"
+checked_at = "2026-12-16"
+
+[[references]]
+id = "qwen-deepseek-flash-1214-20261216"
+url = "https://www.alibabacloud.com/help/tc/model-studio/deepseek-v4-1-flash"
+checked_at = "2026-12-16"
+
+[[prices]]
+scope = "deepseek"
+model = "deepseek-v4.1-flash-1214"
+reference = "deepseek-flash-1214-20261216"
+valid_from = "2026-12-14"
+input_per_million = 0.30
+output_per_million = 1.20
+cached_input_per_million = 0.006
+rate_tier = "peak"
+note = "Official backend version of the deepseek-flash API ID. Peak is 01:00-04:00 and 06:00-10:00 UTC on weekdays outside Chinese public holidays."
+
+[[prices]]
+scope = "deepseek"
+model = "deepseek-v4.1-flash-1214"
+reference = "deepseek-flash-1214-20261216"
+valid_from = "2026-12-14"
+input_per_million = 0.15
+output_per_million = 0.60
+cached_input_per_million = 0.003
+rate_tier = "off-peak"
+note = "Official backend version of the deepseek-flash API ID. Off-peak includes all hours outside the direct API peak windows."
+
+[[prices]]
+scope = "qwen"
+model = "deepseek-v4.1-flash-1214"
+reference = "qwen-deepseek-flash-1214-20261216"
+valid_from = "2026-12-15"
+input_per_million = 0.30
+output_per_million = 1.20
+cached_input_per_million = 0.006
+rate_tier = "peak"
+note = "Exact Alibaba Cloud Model Studio API model in International/Singapore. Peak is 08:00-22:00 UTC+8."
+
+[[prices]]
+scope = "qwen"
+model = "deepseek-v4.1-flash-1214"
+reference = "qwen-deepseek-flash-1214-20261216"
+valid_from = "2026-12-15"
+input_per_million = 0.15
+output_per_million = 0.60
+cached_input_per_million = 0.003
+rate_tier = "off-peak"
+note = "Exact Alibaba Cloud Model Studio API model in International/Singapore. Off-peak is 22:00-08:00 UTC+8."
